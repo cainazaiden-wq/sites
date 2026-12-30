@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gran Beef - Shopping Garden - Catanduva-SP</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        amber: {
+                            850: '#78350f',
+                            950: '#451a03',
+                        },
+                        stone: {
+                            900: '#1c1917',
+                            950: '#0c0a09',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-stone-950 text-stone-100 font-sans antialiased selection:bg-amber-600 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-stone-950/80 backdrop-blur-md border-b border-stone-800 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <i class="fa-solid fa-fire-burner text-amber-500 text-2xl"></i>
+                <span class="font-serif text-xl sm:text-2xl font-bold tracking-wider text-white">Gran Beef</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-300">
+                <a href="#sobre" class="hover:text-amber-500 transition-colors">Sobre</a>
+                <a href="#cardapio" class="hover:text-amber-500 transition-colors">Cardápio</a>
+                <a href="#experiencia" class="hover:text-amber-500 transition-colors">Experiência</a>
+                <a href="#contato" class="hover:text-amber-500 transition-colors">Localização & Contato</a>
+            </nav>
+
+            <div class="hidden md:flex items-center">
+                <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" class="bg-amber-600 hover:bg-amber-700 text-white px-5 py-2.5 rounded-full font-medium text-sm transition-all shadow-lg shadow-amber-600/20 flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Reservas / Pedidos</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-stone-300 hover:text-white focus:outline-none">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-stone-900 border-b border-stone-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#sobre" class="block text-stone-300 hover:text-amber-500 py-2">Sobre</a>
+            <a href="#cardapio" class="block text-stone-300 hover:text-amber-500 py-2">Cardápio</a>
+            <a href="#experiencia" class="block text-stone-300 hover:text-amber-500 py-2">Experiência</a>
+            <a href="#contato" class="block text-stone-300 hover:text-amber-500 py-2">Localização & Contato</a>
+            <div class="pt-2">
+                <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" class="w-full bg-amber-600 hover:bg-amber-700 text-white px-5 py-3 rounded-xl font-medium text-center transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Reservas / Pedidos</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2000&auto=format&fit=crop" alt="Cortes de Carnes Especiais" class="w-full h-full object-cover object-center scale-105 animate-pulse duration-[10000ms]">
+            <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/70 to-stone-950/40"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-24">
+            <!-- Google Review Badge -->
+            <div class="inline-flex items-center gap-2 bg-stone-900/80 border border-stone-800 backdrop-blur-md px-4 py-2 rounded-full mb-6 shadow-xl">
+                <div class="flex text-amber-400 text-sm">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <span class="text-xs sm:text-sm font-medium text-stone-300">Nota <strong class="text-white">5.0</strong> no Google • Excelência em Carnes</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
+                Gran Beef <span class="block text-amber-500 font-sans text-xl sm:text-2xl font-medium mt-2">Shopping Garden - Catanduva-SP</span>
+            </h1>
+            
+            <p class="text-stone-300 text-lg sm:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                A verdadeira experiência em cortes nobres, defumados e parrilha. Um ambiente sofisticado para momentos inesquecíveis.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#cardapio" class="w-full sm:w-auto bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 rounded-full font-semibold transition-all shadow-xl shadow-amber-600/20 text-center">
+                    Ver Cardápio Completo
+                </a>
+                <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-stone-900/80 hover:bg-stone-800 border border-stone-700 text-white px-8 py-4 rounded-full font-semibold transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-amber-500 text-xl"></i>
+                    <span>Consultar Horários / WhatsApp</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll down indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center text-stone-400 animate-bounce">
+            <span class="text-xs mb-2 tracking-widest uppercase">Role</span>
+            <i class="fa-solid fa-chevron-down text-sm"></i>
+        </div>
+    </section>
+
+    <!-- Sobre / Diferenciais -->
+    <section id="sobre" class="py-24 bg-stone-900/50 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div>
+                    <span class="text-amber-500 font-semibold tracking-wider text-sm uppercase">Nossa Tradição</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-6">Paixão por carnes nobres e momentos especiais</h2>
+                    <p class="text-stone-300 font-light leading-relaxed mb-6">
+                        Localizado no coração do Shopping Garden em Catanduva-SP, o <strong class="text-white font-medium">Gran Beef</strong> nasceu para elevar o padrão da gastronomia local. Combinamos cortes selecionados, técnicas apuradas de parrilha e um ambiente acolhedor.
+                    </p>
+                    <p class="text-stone-300 font-light leading-relaxed mb-8">
+                        Seja para um almoço em família, um jantar romântico ou aquela confraternização com amigos, oferecemos uma experiência gastronômica impecável respaldada pela excelência e avaliação máxima de nossos clientes.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 pt-4 border-t border-stone-800">
+                        <div>
+                            <span class="font-serif text-3xl font-bold text-amber-500 block">5.0</span>
+                            <span class="text-xs text-stone-400 uppercase tracking-wider">Avaliação no Google</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-3xl font-bold text-amber-500 block">100%</span>
+                            <span class="text-xs text-stone-400 uppercase tracking-wider">Cortes Selecionados</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=800&auto=format&fit=crop" alt="Parrilha Gran Beef" class="rounded-2xl object-cover h-64 sm:h-80 w-full shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Prato do Restaurante" class="rounded-2xl object-cover h-64 sm:h-80 w-full shadow-2xl mt-8">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section id="cardapio" class="py-24 bg-stone-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-500 font-semibold tracking-wider text-sm uppercase">Gastronomia de Altíssimo Padrão</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">Nosso Cardápio</h2>
+                <p class="text-stone-400 font-light">Conheça algumas de nossas especialidades preparadas na brasa com cortes nobres e acompanhamentos exclusivos.</p>
+            </div>
+
+            <!-- Categorias do Cardápio -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Item 1 -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-6 hover:border-amber-500/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-48 rounded-xl overflow-hidden mb-6">
+                            <img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=600&auto=format&fit=crop" alt="Ancho Nobre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Parrilha</span>
+                        </div>
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Bife Ancho Premium</h3>
+                            <span class="text-amber-500 font-bold text-lg">R$ 115,00</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-4">Corte nobre retirado da parte dianteira do contrafilé, extremamente macio e marmorizado. Acompanha chimichurri da casa e farofa artesanal.</p>
+                    </div>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20pedir%20ou%20reservar%20o%20Bife%20Ancho%20Premium." target="_blank" rel="noopener noreferrer" class="w-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white py-2.5 rounded-xl text-sm font-medium transition-colors text-center block">
+                        Pedir pelo WhatsApp
+                    </a>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-6 hover:border-amber-500/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-48 rounded-xl overflow-hidden mb-6">
+                            <img src="https://images.unsplash.com/photo-1603048588665-791ca8aea617?q=80&w=600&auto=format&fit=crop" alt="Picanha Gran Beef" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Especialidade</span>
+                        </div>
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Picanha Gran Beef (Para 2)</h3>
+                            <span class="text-amber-500 font-bold text-lg">R$ 168,00</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-4">A verdadeira picanha selecionada, grelhada no ponto perfeito à escolha do cliente. Acompanha arroz de alho, fritas rústicas e vinagrete.</p>
+                    </div>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20pedir%20ou%20reservar%20a%20Picanha%20Gran%20Beef." target="_blank" rel="noopener noreferrer" class="w-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white py-2.5 rounded-xl text-sm font-medium transition-colors text-center block">
+                        Pedir pelo WhatsApp
+                    </a>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-6 hover:border-amber-500/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-48 rounded-xl overflow-hidden mb-6">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop" alt="Costela Defumada" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Slow Cook</span>
+                        </div>
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Costela Bovina Defumada</h3>
+                            <span class="text-amber-500 font-bold text-lg">R$ 135,00</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-4">Costela defumada por 12 horas em lenha frutífera, derretendo na boca. Acompanha mandioca na manteiga de garrafa e molho barbecue artesanal.</p>
+                    </div>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20pedir%20ou%20reservar%20a%20Costela%20Bovina%20Defumada." target="_blank" rel="noopener noreferrer" class="w-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white py-2.5 rounded-xl text-sm font-medium transition-colors text-center block">
+                        Pedir pelo WhatsApp
+                    </a>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-6 hover:border-amber-500/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-48 rounded-xl overflow-hidden mb-6">
+                            <img src="https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?q=80&w=600&auto=format&fit=crop" alt="Drinks e Chopp" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Bar</span>
+                        </div>
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Drinks Autorais & Chopp</h3>
+                            <span class="text-amber-500 font-bold text-lg">A partir de R$ 22,00</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-4">Carta de drinks exclusivos, gins tônicas elaboradas e chopp gelado na temperatura ideal para acompanhar suas carnes.</p>
+                    </div>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20saber%20mais%20sobre%20os%20drinks%20e%20bebidas." target="_blank" rel="noopener noreferrer" class="w-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white py-2.5 rounded-xl text-sm font-medium transition-colors text-center block">
+                        Pedir pelo WhatsApp
+                    </a>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-6 hover:border-amber-500/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-48 rounded-xl overflow-hidden mb-6">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop" alt="Burger Artesanal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Burger</span>
+                        </div>
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Gran Burger Angus</h3>
+                            <span class="text-amber-500 font-bold text-lg">R$ 48,00</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-4">Blend exclusivo Angus 180g, queijo cheddar inglês derretido, bacon crocante, cebola caramelizada no brioche artesanal com fritas.</p>
+                    </div>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20pedir%20o%20Gran%20Burger%20Angus." target="_blank" rel="noopener noreferrer" class="w-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white py-2.5 rounded-xl text-sm font-medium transition-colors text-center block">
+                        Pedir pelo WhatsApp
+                    </a>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-6 hover:border-amber-500/50 transition-all group flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-48 rounded-xl overflow-hidden mb-6">
+                            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=600&auto=format&fit=crop" alt="Sobremesa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <span class="absolute top-3 right-3 bg-amber-600 text-white text-xs font-semibold px-3 py-1 rounded-full">Sobremesa</span>
+                        </div>
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Panache de Doce de Leite</h3>
+                            <span class="text-amber-500 font-bold text-lg">R$ 28,00</span>
+                        </div>
+                        <p class="text-stone-400 text-sm font-light mb-4">Sobremesa artesanal com legítimo doce de leite argentino, sorvete de baunilha Bourbon e telha de castanhas crocantes.</p>
+                    </div>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20pedir%20a%20sobremesa." target="_blank" rel="noopener noreferrer" class="w-full bg-stone-800 hover:bg-amber-600 text-stone-200 hover:text-white py-2.5 rounded-xl text-sm font-medium transition-colors text-center block">
+                        Pedir pelo WhatsApp
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- CTA Cardápio Completo -->
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20receber%20o%20cardápio%20completo." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-amber-600 hover:bg-amber-700 text-white px-8 py-4 rounded-full font-semibold transition-all shadow-lg shadow-amber-600/20">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>Solicitar Cardápio Completo no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiência / Ambiente -->
+    <section id="experiencia" class="py-24 bg-stone-900/50 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-amber-500 font-semibold tracking-wider text-sm uppercase">Ambiente Exclusivo</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-6">Conforto e sofisticação no Shopping Garden</h2>
+                    <p class="text-stone-300 font-light leading-relaxed mb-6">
+                        Localizado em uma das áreas mais charmosas de Catanduva, nosso restaurante foi projetado para proporcionar uma atmosfera acolhedora e moderna. 
+                    </p>
+                    <ul class="space-y-4 text-stone-300 font-light mb-8">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-amber-500"></i>
+                            <span>Ambiente climatizado e decorado com sofisticação</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-amber-500"></i>
+                            <span>Localização privilegiada com fácil acesso no Shopping Garden</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-check text-amber-500"></i>
+                            <span>Atendimento personalizado e equipe especializada</span>
+                        </li>
+                    </ul>
+                    <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" class="inline-block bg-stone-800 hover:bg-stone-700 text-white px-6 py-3 rounded-xl font-medium transition-colors border border-stone-700">
+                        Fazer uma Reserva
+                    </a>
+                </div>
+                <div class="relative">
+                    <div class="aspect-video lg:aspect-square rounded-2xl overflow-hidden shadow-2xl border border-stone-800">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop" alt="Ambiente Gran Beef" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato & Localização -->
+    <section id="contato" class="py-24 bg-stone-950 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-500 font-semibold tracking-wider text-sm uppercase">Venha nos visitar</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mt-2 mb-4">Localização & Horários</h2>
+                <p class="text-stone-400 font-light">Estamos prontos para te receber com o melhor atendimento de Catanduva-SP.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Info Card: Endereço -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-8 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-amber-600/10 border border-amber-600/30 flex items-center justify-center text-amber-500 text-xl mb-6">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Endereço</h3>
+                    <p class="text-stone-300 font-light mb-6">Gran Beef - Shopping Garden<br>Catanduva - SP</p>
+                    <a href="https://maps.google.com/?q=Shopping+Garden+Catanduva" target="_blank" rel="noopener noreferrer" class="mt-auto bg-stone-800 hover:bg-stone-700 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition-colors border border-stone-700 w-full">
+                        Consulte no mapa
+                    </a>
+                </div>
+
+                <!-- Info Card: WhatsApp -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-8 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-amber-600/10 border border-amber-600/30 flex items-center justify-center text-amber-500 text-xl mb-6">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">WhatsApp / Telefone</h3>
+                    <p class="text-stone-300 font-light mb-6">(17) 99650-1428<br>Atendimento rápido e direto</p>
+                    <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" class="mt-auto bg-amber-600 hover:bg-amber-700 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition-colors w-full shadow-lg shadow-amber-600/20">
+                        Enviar Mensagem
+                    </a>
+                </div>
+
+                <!-- Info Card: Horários -->
+                <div class="bg-stone-900/60 border border-stone-800/80 rounded-2xl p-8 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-amber-600/10 border border-amber-600/30 flex items-center justify-center text-amber-500 text-xl mb-6">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Horários de Funcionamento</h3>
+                    <p class="text-stone-300 font-light mb-6">Consulte pelo WhatsApp<br>para verificar horários especiais</p>
+                    <a href="https://wa.me/55017996501428?text=Olá,%20gostaria%20de%20saber%20os%20horários%20de%20funcionamento%20atuais." target="_blank" rel="noopener noreferrer" class="mt-auto bg-stone-800 hover:bg-stone-700 text-white px-5 py-2.5 rounded-xl text-sm font-medium transition-colors border border-stone-700 w-full">
+                        Consultar Horários
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 border-t border-stone-800 py-12 text-stone-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+            <div>
+                <a href="#" class="font-serif text-xl font-bold text-white block mb-1">Gran Beef - Shopping Garden - Catanduva-SP</a>
+                <p class="text-stone-500 text-xs">Todos os direitos reservados • Nota 5.0 no Google</p>
+            </div>
+            
+            <div class="flex items-center gap-6">
+                <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" class="text-stone-300 hover:text-amber-500 transition-colors text-lg" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://maps.google.com/?q=Shopping+Garden+Catanduva" target="_blank" rel="noopener noreferrer" class="text-stone-300 hover:text-amber-500 transition-colors text-lg" aria-label="Localização">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/55017996501428" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp" class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-2xl shadow-2xl transition-all duration-300 hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Script Simples para Menu Mobile -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fechar menu ao clicar em algum link mobile
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
