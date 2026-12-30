@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeSushi Catanduva | O Melhor Comida Japonesa</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sushi: {
+                            red: '#990000',
+                            darkred: '#660000',
+                            black: '#121212',
+                            card: '#1a1a1a',
+                            gold: '#d4af37',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        .font-playfair {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-sushi-black text-gray-100 font-sans antialiased selection:bg-sushi-red selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-sushi-black/90 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl font-playfair font-bold tracking-wider text-white">WE<span class="text-sushi-red">SUSHI</span></span>
+                <span class="text-xs uppercase tracking-widest text-gray-400 border-l border-gray-700 pl-2 hidden sm:inline">Catanduva</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#cardapio" class="hover:text-sushi-red transition-colors">Cardápio</a>
+                <a href="#sobre" class="hover:text-sushi-red transition-colors">A Experiência</a>
+                <a href="#avaliacoes" class="hover:text-sushi-red transition-colors">Avaliações</a>
+                <a href="#contato" class="hover:text-sushi-red transition-colors">Contato</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="https://wa.me/5517997130204" target="_blank" class="hidden sm:inline-flex items-center justify-center bg-sushi-red hover:bg-sushi-darkred text-white px-5 py-2.5 rounded-full text-sm font-medium transition-all transform hover:scale-105 shadow-lg shadow-sushi-red/30">
+                    <i class="fab fa-whatsapp mr-2 text-lg"></i> Pedir Agora
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-sushi-card border-b border-gray-800 px-4 pt-2 pb-6 space-y-3">
+            <a href="#cardapio" class="block py-2 text-gray-300 hover:text-sushi-red">Cardápio</a>
+            <a href="#sobre" class="block py-2 text-gray-300 hover:text-sushi-red">A Experiência</a>
+            <a href="#avaliacoes" class="block py-2 text-gray-300 hover:text-sushi-red">Avaliações</a>
+            <a href="#contato" class="block py-2 text-gray-300 hover:text-sushi-red">Contato</a>
+            <a href="https://wa.me/5517997130204" target="_blank" class="flex items-center justify-center w-full bg-sushi-red text-white py-3 rounded-xl font-medium mt-4">
+                <i class="fab fa-whatsapp mr-2"></i> Pedir pelo WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=1920&auto=format&fit=crop" alt="Sushi Background" class="w-full h-full object-cover opacity-30 scale-105 animate-pulse duration-1000">
+            <div class="absolute inset-0 bg-gradient-to-t from-sushi-black via-sushi-black/60 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-20">
+            <!-- Google Rating Badge -->
+            <div class="inline-flex items-center bg-gray-900/80 border border-gray-800 rounded-full px-4 py-1.5 mb-6 backdrop-blur-sm">
+                <div class="flex text-amber-400 text-sm space-x-1 mr-2">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <span class="text-xs sm:text-sm font-medium text-gray-300">Nota <strong class="text-white">5.0</strong> no Google (Avaliação real)</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-playfair font-bold text-white tracking-tight mb-6">
+                A verdadeira arte do <span class="text-sushi-red">Sushi</span> em Catanduva
+            </h1>
+            
+            <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light">
+                Ingredientes frescos, cortes precisos e uma experiência gastronômica inesquecível entregue na sua casa ou servida com excelência.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/5517997130204" target="_blank" class="w-full sm:w-auto bg-sushi-red hover:bg-sushi-darkred text-white px-8 py-4 rounded-full font-semibold text-lg transition-all transform hover:-translate-y-0.5 shadow-xl shadow-sushi-red/40 flex items-center justify-center">
+                    <i class="fab fa-whatsapp mr-3 text-2xl"></i> Fazer Pedido no WhatsApp
+                </a>
+                <a href="#cardapio" class="w-full sm:w-auto bg-transparent hover:bg-white/5 border border-gray-700 hover:border-gray-500 text-white px-8 py-4 rounded-full font-semibold text-lg transition-all flex items-center justify-center">
+                    Ver Cardápio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights / Features -->
+    <section class="py-16 bg-sushi-card border-y border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="w-14 h-14 rounded-2xl bg-sushi-red/10 border border-sushi-red/30 flex items-center justify-center text-sushi-red text-2xl flex-shrink-0">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-1">Peixes Frescos Diariamente</h3>
+                        <p class="text-sm text-gray-400">Seleção rigorosa dos melhores ingredientes do mercado.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="w-14 h-14 rounded-2xl bg-sushi-red/10 border border-sushi-red/30 flex items-center justify-center text-sushi-red text-2xl flex-shrink-0">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-1">Excelência 5 Estrelas</h3>
+                        <p class="text-sm text-gray-400">Reconhecido pela máxima satisfação dos nossos clientes.</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row items-center space-y-4 md:space-y-0 md:space-x-4">
+                    <div class="w-14 h-14 rounded-2xl bg-sushi-red/10 border border-sushi-red/30 flex items-center justify-center text-sushi-red text-2xl flex-shrink-0">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white mb-1">Delivery Rápido</h3>
+                        <p class="text-sm text-gray-400">Seu pedido chega fresco e perfeitamente embalado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section id="cardapio" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-sushi-red text-sm font-semibold uppercase tracking-widest mb-3 block">Nossas Especialidades</span>
+            <h2 class="text-3xl sm:text-5xl font-playfair font-bold text-white mb-4">Cardápio WeSushi</h2>
+            <p class="text-gray-400">Pratos preparados com técnica milenar e um toque contemporâneo exclusivo de WeSushi Catanduva.</p>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Item 1 -->
+            <div class="bg-sushi-card rounded-2xl overflow-hidden border border-gray-800 hover:border-sushi-red/50 transition-all group">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?q=80&w=800&auto=format&fit=crop" alt="Combo Especial" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <span class="absolute top-3 right-3 bg-sushi-red text-white text-xs font-bold px-3 py-1 rounded-full">Mais Vendido</span>
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Combo WeSushi Especial (32 peças)</h3>
+                        <span class="text-sushi-red font-bold">R$ 119,90</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">Atum, salmão, niguiris, hossomakis e uramakis selecionados pelo chef.</p>
+                    <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20pedir%20o%20Combo%20WeSushi%20Especial" target="_blank" class="w-full bg-gray-800 hover:bg-sushi-red text-white text-sm font-medium py-2.5 rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2"></i> Pedir Este
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-sushi-card rounded-2xl overflow-hidden border border-gray-800 hover:border-sushi-red/50 transition-all group">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?q=80&w=800&auto=format&fit=crop" alt="Uramaki Salmão" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Uramaki Philadelphia (10 pcs)</h3>
+                        <span class="text-sushi-red font-bold">R$ 44,90</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">Salmão fresco, cream cheese Philadelphia e cebolinha envoltos em arroz e gergelim.</p>
+                    <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20pedir%20o%20Uramaki%20Philadelphia" target="_blank" class="w-full bg-gray-800 hover:bg-sushi-red text-white text-sm font-medium py-2.5 rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2"></i> Pedir Este
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-sushi-card rounded-2xl overflow-hidden border border-gray-800 hover:border-sushi-red/50 transition-all group">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?q=80&w=800&auto=format&fit=crop" alt="Temaki" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Temaki Hot Filadélfia</h3>
+                        <span class="text-sushi-red font-bold">R$ 32,90</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">Cone empanado e frito recheado com salmão grelhado, cream cheese e molho taritê.</p>
+                    <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20pedir%20o%20Temaki%20Hot%20Filadélfia" target="_blank" class="w-full bg-gray-800 hover:bg-sushi-red text-white text-sm font-medium py-2.5 rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2"></i> Pedir Este
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="bg-sushi-card rounded-2xl overflow-hidden border border-gray-800 hover:border-sushi-red/50 transition-all group">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?q=80&w=800&auto=format&fit=crop" alt="Sashimi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Sashimi de Salmão (15 fatias)</h3>
+                        <span class="text-sushi-red font-bold">R$ 68,90</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">Fatias nobres de salmão fresco cortadas com precisão milimétrica.</p>
+                    <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20pedir%20o%20Sashimi%20de%20Salmão" target="_blank" class="w-full bg-gray-800 hover:bg-sushi-red text-white text-sm font-medium py-2.5 rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2"></i> Pedir Este
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="bg-sushi-card rounded-2xl overflow-hidden border border-gray-800 hover:border-sushi-red/50 transition-all group">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=800&auto=format&fit=crop" alt="Hot Roll" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Hot Holl Especial (10 pcs)</h3>
+                        <span class="text-sushi-red font-bold">R$ 39,90</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">Roll empanado com cobertura de geleia de pimenta e cream cheese.</p>
+                    <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20pedir%20o%20Hot%20Holl%20Especial" target="_blank" class="w-full bg-gray-800 hover:bg-sushi-red text-white text-sm font-medium py-2.5 rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2"></i> Pedir Este
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="bg-sushi-card rounded-2xl overflow-hidden border border-gray-800 hover:border-sushi-red/50 transition-all group">
+                <div class="h-48 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?q=80&w=800&auto=format&fit=crop" alt="Sunomono" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-lg font-bold text-white">Sunomono Tradicional</h3>
+                        <span class="text-sushi-red font-bold">R$ 19,90</span>
+                    </div>
+                    <p class="text-sm text-gray-400 mb-4">Salada de pepino japonês fatiado fino, kani-kama, gergelim e molho sunomono levemente adocicado.</p>
+                    <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20pedir%20o%20Sunomono%20Tradicional" target="_blank" class="w-full bg-gray-800 hover:bg-sushi-red text-white text-sm font-medium py-2.5 rounded-xl transition-colors flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2"></i> Pedir Este
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-12">
+            <a href="https://wa.me/5517997130204?text=Olá,%20gostaria%20de%20ver%20o%20cardápio%20completo" target="_blank" class="inline-flex items-center text-white border border-gray-700 hover:border-sushi-red hover:bg-sushi-red/10 px-8 py-3.5 rounded-full font-medium transition-all">
+                <i class="fab fa-whatsapp mr-2 text-xl text-sushi-red"></i> Solicitar Cardápio Completo via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-24 bg-sushi-card border-y border-gray-800 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-sushi-red text-sm font-semibold uppercase tracking-widest mb-3 block">Nossa História</span>
+                    <h2 class="text-3xl sm:text-5xl font-playfair font-bold text-white mb-6">Tradição e inovação em cada peça</h2>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        No <strong class="text-white">WeSushi Catanduva</strong>, acreditamos que a culinária japonesa vai muito além de alimentar; é uma experiência sensorial completa. Cuidamos de cada detalhe, desde a escolha minuciosa dos pescados até a harmonia dos sabores no prato.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Nossa nota máxima de 5.0 estrelas nas avaliações do Google reflete o nosso compromisso inegociável com a qualidade e a satisfação de cada cliente que confia na nossa culinária.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 border-t border-gray-800 pt-6">
+                        <div>
+                            <span class="block text-3xl font-playfair font-bold text-sushi-red mb-1">5.0</span>
+                            <span class="text-sm text-gray-400">Avaliação Máxima no Google</span>
+                        </div>
+                        <div>
+                            <span class="block text-3xl font-playfair font-bold text-sushi-red mb-1">100%</span>
+                            <span class="text-sm text-gray-400">Ingredientes Frescos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-2 bg-gradient-to-r from-sushi-red to-amber-600 rounded-3xl blur-lg opacity-30"></div>
+                    <div class="relative rounded-2xl overflow-hidden border border-gray-800">
+                        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?q=80&w=800&auto=format&fit=crop" alt="Chef preparando sushi" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avaliações (Google Review) -->
+    <section id="avaliacoes" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <span class="text-sushi-red text-sm font-semibold uppercase tracking-widest mb-3 block">Depoimentos</span>
+            <h2 class="text-3xl sm:text-5xl font-playfair font-bold text-white mb-4">O que dizem nossos clientes</h2>
+            <p class="text-gray-400">A opinião de quem já experimentou o melhor sushi de Catanduva.</p>
+        </div>
+
+        <div class="max-w-xl mx-auto">
+            <div class="bg-sushi-card border border-gray-800 p-8 rounded-3xl relative shadow-xl">
+                <div class="flex items-center space-x-1 text-amber-400 text-sm mb-4">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-200 italic mb-6 text-lg">
+                    "Simplesmente perfeito! Peixes extremamente frescos, entrega pontual e atendimento impecável. Sem dúvidas o melhor sushi da região. Nota 10!"
+                </p>
+                <div class="flex items-center justify-between border-t border-gray-800 pt-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-sushi-red/20 text-sushi-red flex items-center justify-center font-bold">
+                            GC
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-white text-sm">Gabriela Carvalho</h4>
+                            <span class="text-xs text-gray-400">Local Guide • Avaliação Verificada Google</span>
+                        </div>
+                    </div>
+                    <i class="fab fa-google text-gray-500 text-xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato e Informações -->
+    <section id="contato" class="py-24 bg-sushi-card border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Info -->
+                <div>
+                    <span class="text-sushi-red text-sm font-semibold uppercase tracking-widest mb-3 block">Fale Conosco</span>
+                    <h2 class="text-3xl sm:text-4xl font-playfair font-bold text-white mb-6">Venha saborear ou peça em casa</h2>
+                    <p class="text-gray-300 mb-8">
+                        Estamos prontos para preparar o seu pedido com todo o cuidado e agilidade. Entre em contato pelo WhatsApp para pedidos e informações.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-sushi-red/10 border border-sushi-red/30 flex items-center justify-center text-sushi-red text-xl flex-shrink-0 mt-1">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold mb-1">Endereço</h3>
+                                <p class="text-gray-400 text-sm">Catanduva - SP<br><span class="text-xs text-gray-500">(Referência nº 1 na avaliação de Gabriela Carvalho)</span></p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-sushi-red/10 border border-sushi-red/30 flex items-center justify-center text-sushi-red text-xl flex-shrink-0 mt-1">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold mb-1">WhatsApp / Telefone</h3>
+                                <a href="https://wa.me/5517997130204" target="_blank" class="text-gray-300 hover:text-sushi-red text-sm transition-colors">(17) 99713-0204</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="w-12 h-12 rounded-xl bg-sushi-red/10 border border-sushi-red/30 flex items-center justify-center text-sushi-red text-xl flex-shrink-0 mt-1">
+                                <i class="far fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-white font-bold mb-1">Horário de Atendimento</h3>
+                                <p class="text-gray-300 text-sm font-medium">Consulte pelo WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action Box -->
+                <div class="bg-sushi-black border border-gray-800 p-8 sm:p-10 rounded-3xl flex flex-col justify-center text-center">
+                    <div class="w-16 h-16 bg-sushi-red/20 text-sushi-red rounded-full flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3 class="text-2xl font-playfair font-bold text-white mb-3">Pronto para pedir?</h3>
+                    <p class="text-gray-400 mb-8 text-sm sm:text-base">
+                        Clique no botão abaixo para abrir o WhatsApp do WeSushi Catanduva e fazer seu pedido agora mesmo com rapidez.
+                    </p>
+                    <a href="https://wa.me/5517997130204" target="_blank" class="w-full bg-sushi-red hover:bg-sushi-darkred text-white py-4 rounded-2xl font-semibold text-lg transition-all shadow-xl shadow-sushi-red/30 flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2 text-2xl"></i> Chamar no WhatsApp
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-sushi-black border-t border-gray-900 py-12 text-center text-gray-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="text-xl font-playfair font-bold tracking-wider text-white block mb-4">WE<span class="text-sushi-red">SUSHI</span> CATANDUVA</span>
+            <p class="mb-4">O melhor da culinária japonesa em Catanduva - SP</p>
+            <p>&copy; <span id="year"></span> WeSushi Catanduva. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5517997130204" target="_blank" aria-label="Fale conosco no WhatsApp" class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba5a] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl transition-transform transform hover:scale-110">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts simples -->
+    <script>
+        // Ano atual no footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Menu Mobile Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile ao clicar em algum link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
