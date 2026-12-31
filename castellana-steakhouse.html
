@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Castellana Steakhouse | A Melhor Churrascaria</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        steak: {
+                            900: '#1a0f0d',
+                            800: '#2c1815',
+                            700: '#3d221e',
+                            600: '#5c332e',
+                            500: '#8c4a42',
+                        },
+                        gold: {
+                            500: '#d4af37',
+                            400: '#e6c55c',
+                            600: '#aa8c2c'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-steak-900 text-gray-100 font-sans antialiased selection:bg-gold-500 selection:text-steak-900">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-steak-900/95 backdrop-blur-md border-b border-steak-700 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <i class="fa-solid fa-fire text-gold-500 text-2xl"></i>
+                <span class="font-serif text-2xl sm:text-3xl font-bold tracking-wider text-white">CASTELLANA <span class="text-gold-500 font-light text-xl">Steakhouse</span></span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#sobre" class="hover:text-gold-500 transition-colors">A Casa</a>
+                <a href="#cardapio" class="hover:text-gold-500 transition-colors">Cardápio</a>
+                <a href="#experiencia" class="hover:text-gold-500 transition-colors">Experiência</a>
+                <a href="#localizacao" class="hover:text-gold-500 transition-colors">Localização & Contato</a>
+            </nav>
+
+            <div class="hidden md:flex items-center gap-4">
+                <a href="https://wa.me/5501735244000" target="_blank" class="bg-gold-500 hover:bg-gold-600 text-steak-900 font-bold px-5 py-2.5 rounded-full transition-all transform hover:scale-105 flex items-center gap-2 shadow-lg shadow-gold-500/20">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    Reservas
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-gray-300 hover:text-white focus:outline-none text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-steak-800 border-b border-steak-700 px-4 pt-2 pb-6 space-y-3">
+            <a href="#sobre" class="block py-2 hover:text-gold-500 transition-colors">A Casa</a>
+            <a href="#cardapio" class="block py-2 hover:text-gold-500 transition-colors">Cardápio</a>
+            <a href="#experiencia" class="block py-2 hover:text-gold-500 transition-colors">Experiência</a>
+            <a href="#localizacao" class="block py-2 hover:text-gold-500 transition-colors">Localização & Contato</a>
+            <a href="https://wa.me/5501735244000" target="_blank" class="w-full mt-2 bg-gold-500 hover:bg-gold-600 text-steak-900 font-bold py-3 rounded-xl flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> Reservar pelo WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 bg-steak-900 overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=2000&auto=format&fit=crop" alt="Steakhouse Background" class="w-full h-full object-cover object-center opacity-35 scale-105 animate-pulse duration-[10000ms]">
+            <div class="absolute inset-0 bg-gradient-to-t from-steak-900 via-steak-900/60 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center py-20">
+            <div class="inline-flex items-center gap-2 bg-steak-800/80 border border-gold-500/30 rounded-full px-4 py-1.5 mb-6 backdrop-blur-sm">
+                <div class="flex text-gold-500 text-sm">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <span class="text-sm font-semibold text-gray-200">Nota 5.0 no Google</span>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-tight">
+                A Arte do <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-gold-600">Churrasco</span> Nobre
+            </h1>
+
+            <p class="text-lg sm:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light">
+                Bem-vindo ao <strong class="text-white font-medium">Castellana Steakhouse</strong>. Cortes selecionados, maciez incomparável e o verdadeiro sabor da carne defumada e grelhada na brasa.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/5501735244000" target="_blank" class="w-full sm:w-auto bg-gold-500 hover:bg-gold-600 text-steak-900 font-bold px-8 py-4 rounded-full text-lg transition-all transform hover:scale-105 shadow-xl shadow-gold-500/10 flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i> Fazer Reserva / Pedir
+                </a>
+                <a href="#cardapio" class="w-full sm:w-auto bg-steak-800 hover:bg-steak-700 text-white border border-steak-600 font-semibold px-8 py-4 rounded-full text-lg transition-all flex items-center justify-center gap-2">
+                    Ver Cardápio <i class="fa-solid fa-arrow-down text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Casa -->
+    <section id="sobre" class="py-24 bg-steak-800/50 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-steak-700">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1000&auto=format&fit=crop" alt="Cortes de Carnes Nobres" class="w-full h-[450px] object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-steak-900 border border-gold-500/40 p-6 rounded-2xl shadow-2xl hidden sm:block max-w-xs">
+                        <div class="text-gold-500 font-serif text-4xl font-bold mb-1">5.0 ★</div>
+                        <p class="text-sm text-gray-300">Reconhecido pela excelência e satisfação absoluta dos nossos clientes no Google.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="text-gold-500 font-semibold tracking-widest uppercase text-sm">Tradição & Qualidade</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-6">Uma Experiência Carnívora Inesquecível</h2>
+                    <p class="text-gray-300 mb-6 font-light leading-relaxed">
+                        No <strong class="text-white font-medium">Castellana Steakhouse</strong>, cada corte é tratado com o máximo respeito. Selecionamos rigorosamente a origem da carne para garantir marmoreio perfeito, suculência e maciez que derretem na boca.
+                    </p>
+                    <p class="text-gray-300 mb-8 font-light leading-relaxed">
+                        Nosso ambiente foi planejado para proporcionar momentos memoráveis entre amigos e familiares, unindo a rústica paixão pelo fogo a um atendimento impecável.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 pt-4 border-t border-steak-700">
+                        <div>
+                            <div class="text-3xl font-serif font-bold text-gold-500 mb-1">100%</div>
+                            <div class="text-sm text-gray-400">Carnes Selecionadas</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-serif font-bold text-gold-500 mb-1">Artesanal</div>
+                            <div class="text-sm text-gray-400">Acompanhamentos e Molhos</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section id="cardapio" class="py-24 bg-steak-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-500 font-semibold tracking-widest uppercase text-sm">Delícias na Brasa</span>
+                <h2 class="font-serif text-4xl font-bold text-white mt-2 mb-4">Nosso Cardápio</h2>
+                <p class="text-gray-400">Conheça nossos cortes nobres e pratos principais preparados artesanalmente pelo nosso chef.</p>
+            </div>
+
+            <!-- Grid do Cardápio -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Item 1 -->
+                <div class="bg-steak-800/80 border border-steak-700 rounded-2xl p-6 hover:border-gold-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Ancho Castellana (Prime)</h3>
+                            <span class="text-gold-500 font-serif text-xl font-bold">R$ 119,00</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Corte nobre retirado da parte dianteira da contrafilé, extremamente macio e com excelente marmoreio.</p>
+                    </div>
+                    <div class="text-xs text-steak-500 font-semibold uppercase tracking-wider">Acompanha guarnição da casa</div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-steak-800/80 border border-steak-700 rounded-2xl p-6 hover:border-gold-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Bife de Chorizo</h3>
+                            <span class="text-gold-500 font-serif text-xl font-bold">R$ 115,00</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">O clássico argentino. Capa de gordura uniforme que garante suculência incomparável e sabor marcante.</p>
+                    </div>
+                    <div class="text-xs text-steak-500 font-semibold uppercase tracking-wider">Acompanha guarnição da casa</div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-steak-800/80 border border-steak-700 rounded-2xl p-6 hover:border-gold-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Tomahawk Steak (Para 2 pessoas)</h3>
+                            <span class="text-gold-500 font-serif text-xl font-bold">R$ 260,00</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Espetacular corte de carne bovina com osso longo, unindo o sabor do ribeye e a maciez inconfundível.</p>
+                    </div>
+                    <div class="text-xs text-steak-500 font-semibold uppercase tracking-wider">Serve 2 pessoas com fartura</div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-steak-800/80 border border-steak-700 rounded-2xl p-6 hover:border-gold-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Costela Premium Defumada (12h)</h3>
+                            <span class="text-gold-500 font-serif text-xl font-bold">R$ 98,00</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Costela bovina assada lentamente por 12 horas, desmanchando ao toque do garfo com toque defumado.</p>
+                    </div>
+                    <div class="text-xs text-steak-500 font-semibold uppercase tracking-wider">Edição Limitada</div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="bg-steak-800/80 border border-steak-700 rounded-2xl p-6 hover:border-gold-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Picanha Nobre Castellana</h3>
+                            <span class="text-gold-500 font-serif text-xl font-bold">R$ 139,00</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">A rainha das carnes brasileiras. Fatiada na espessura ideal, grelhada no ponto perfeito da casa.</p>
+                    </div>
+                    <div class="text-xs text-steak-500 font-semibold uppercase tracking-wider">Acompanha guarnição da casa</div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="bg-steak-800/80 border border-steak-700 rounded-2xl p-6 hover:border-gold-500/50 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-2">
+                            <h3 class="font-serif text-xl font-bold text-white">Burger Artesanal da Casa</h3>
+                            <span class="text-gold-500 font-serif text-xl font-bold">R$ 48,00</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Blend exclusivo de carnes nobles (180g), queijo cheddar inglês derretido, bacon crocante e molho especial.</p>
+                    </div>
+                    <div class="text-xs text-steak-500 font-semibold uppercase tracking-wider">Acompanha fritas rústicas</div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="https://wa.me/5501735244000" target="_blank" class="inline-flex items-center gap-2 bg-steak-800 hover:bg-steak-700 text-gold-500 border border-gold-500/40 px-8 py-3.5 rounded-full font-semibold transition-all">
+                    <i class="fa-brands fa-whatsapp"></i> Solicitar Cardápio Completo via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiência / Diferenciais -->
+    <section id="experiencia" class="py-24 bg-steak-800/30 border-y border-steak-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-500 font-semibold tracking-widest uppercase text-sm">Por que nos escolher?</span>
+                <h2 class="font-serif text-4xl font-bold text-white mt-2 mb-4">A Experiência Castellana</h2>
+                <p class="text-gray-400">Garantimos momentos inesquecíveis através de pilares fundamentais da alta gastronomia.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-steak-900 border border-steak-700 p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-steak-800 text-gold-500 rounded-full flex items-center justify-center text-2xl mx-auto mb-6 border border-steak-700">
+                        <i class="fa-solid fa-fire-burner"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Brassa na Medida Certa</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Técnicas apuradas de grelha e defumação que realçam o sabor natural de cada corte nobre.</p>
+                </div>
+
+                <div class="bg-steak-900 border border-steak-700 p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-steak-800 text-gold-500 rounded-full flex items-center justify-center text-2xl mx-auto mb-6 border border-steak-700">
+                        <i class="fa-solid fa-wine-glass"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Carta de Vinhos & Drinks</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Rótulos selecionados de vinícolas renomadas e drinks autorais perfeitamente harmonizados.</p>
+                </div>
+
+                <div class="bg-steak-900 border border-steak-700 p-8 rounded-2xl text-center">
+                    <div class="w-16 h-16 bg-steak-800 text-gold-500 rounded-full flex items-center justify-center text-2xl mx-auto mb-6 border border-steak-700">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">Excelência Reconhecida</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Avaliação máxima de 5.0 estrelas no Google, atestando o carinho e dedicação com nossos clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização & Contato -->
+    <section id="localizacao" class="py-24 bg-steak-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <div>
+                    <span class="text-gold-500 font-semibold tracking-widest uppercase text-sm">Venha nos visitar</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2 mb-6">Localização & Contato</h2>
+                    
+                    <div class="space-y-6 mb-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-steak-800 border border-steak-700 flex items-center justify-center text-gold-500 flex-shrink-0 mt-1">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">Endereço</h4>
+                                <p class="text-gray-300">Consulte no mapa</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-steak-800 border border-steak-700 flex items-center justify-center text-gold-500 flex-shrink-0 mt-1">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">Telefone / WhatsApp</h4>
+                                <a href="https://wa.me/5501735244000" target="_blank" class="text-gold-400 hover:underline">(017) 3524-4000</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-steak-800 border border-steak-700 flex items-center justify-center text-gold-500 flex-shrink-0 mt-1">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white mb-1">Horário de Atendimento</h4>
+                                <p class="text-gray-300 font-medium text-gold-400">Consulte pelo WhatsApp</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/5501735244000" target="_blank" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-600 text-steak-900 font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg shadow-gold-500/10">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Falar no WhatsApp Agora
+                    </a>
+                </div>
+
+                <!-- Mapa / Local Card -->
+                <div class="bg-steak-800/80 border border-steak-700 p-8 rounded-2xl shadow-2xl relative overflow-hidden text-center flex flex-col items-center justify-center min-h-[380px]">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#d4af37_1px,transparent_1px)] [background-size:16px_16px]"></div>
+                    
+                    <div class="relative z-10 max-w-sm">
+                        <div class="w-20 h-20 bg-steak-900 border border-gold-500/40 rounded-full flex items-center justify-center text-gold-500 text-3xl mx-auto mb-6 shadow-xl">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-white mb-3">Castellana Steakhouse</h3>
+                        <p class="text-gray-300 mb-6 font-light">Pronto para viver uma experiência gastronômica única? Consulte nossa localização exata ou tire suas dúvidas rapidamente.</p>
+                        <a href="https://wa.me/5501735244000" target="_blank" class="inline-block bg-steak-900 hover:bg-steak-700 text-gold-500 border border-gold-500/50 font-semibold px-6 py-3 rounded-full transition-all w-full">
+                            Consultar Rota / WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-steak-950 border-t border-steak-800 py-12 text-gray-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-fire text-gold-500 text-xl"></i>
+                <span class="font-serif text-xl font-bold tracking-wider text-white">Castellana Steakhouse</span>
+            </div>
+            
+            <p class="text-xs text-gray-500">
+                &copy; <span id="year"></span> Castellana Steakhouse. Todos os direitos reservados. Nota 5.0 no Google.
+            </p>
+
+            <div class="flex items-center gap-4 text-lg">
+                <a href="https://wa.me/5501735244000" target="_blank" class="text-gray-400 hover:text-gold-500 transition-colors">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-gold-500 transition-colors">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5501735244000" target="_blank" aria-label="WhatsApp" class="fixed bottom-6 right-6 z-50 bg-green-600 hover:bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl transition-all transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Ano automático no footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fechar menu mobile ao clicar em um link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
